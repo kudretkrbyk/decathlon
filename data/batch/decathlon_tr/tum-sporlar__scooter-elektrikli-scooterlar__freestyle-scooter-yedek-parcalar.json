@@ -1,0 +1,54 @@
+{
+  "source": {
+    "site": "decathlon_tr",
+    "category_url": "https://www.decathlon.com.tr/tum-sporlar/scooter-elektrikli-scooterlar/freestyle-scooter-yedek-parcalar",
+    "fetched_at_utc": "2026-04-08T18:56:38.224242+00:00",
+    "fetch_mode": "markdown_mirror",
+    "page_urls": [
+      "https://www.decathlon.com.tr/tum-sporlar/scooter-elektrikli-scooterlar/freestyle-scooter-yedek-parcalar"
+    ]
+  },
+  "category": {
+    "slug": "freestyle-scooter-yedek-parcalar",
+    "title": "Freestyle Scooter Yedek Parçaları ve Fiyatları",
+    "controller": "category",
+    "product_count": 1,
+    "reported_product_count": 1
+  },
+  "products": [
+    {
+      "model_code": "8572873",
+      "super_model_id": "312214",
+      "article_code": null,
+      "product_id": 312214,
+      "product_attribute_id": null,
+      "sku": null,
+      "sku_group_id": "8572873",
+      "name": "Scooter Kaydırmaz Yüzeyi - 900",
+      "brand": "Decathlon",
+      "category": null,
+      "price": 170.0,
+      "regular_price": 195.0,
+      "currency": "TRY",
+      "currency_sign": "₺",
+      "percent_off": 12,
+      "rating_average": null,
+      "rating_count": 30,
+      "available": true,
+      "stock": null,
+      "country_available": true,
+      "zone_available": null,
+      "fulfillment_types": null,
+      "color": "SİYAH",
+      "size": null,
+      "url": "https://www.decathlon.com.tr/p/scooter-kaydirmaz-yuzeyi-900/_/R-p-312214?mc=8572873&c=S%C4%B0YAH",
+      "base_product_url": "https://www.decathlon.com.tr/p/scooter-kaydirmaz-yuzeyi-900/_/R-p-312214",
+      "image_url": "https://contents.mediadecathlon.com/p1810942/k$bab86fdbb81b9add37b378654a5911f4/sq/scooter-kaydirmaz-yuzeyi-900.jpg?format=auto&f=800x0",
+      "thumb_url": null,
+      "last_updated_on": null,
+      "lowest_price_in_30_days": null,
+      "discount_period": "13.03.2026 - 21.06.2026 arası",
+      "raw_title": "Scooter Kaydırmaz Yüzeyi - 900"
+    }
+  ]
+}

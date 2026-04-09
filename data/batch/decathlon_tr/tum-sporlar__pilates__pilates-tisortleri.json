@@ -1,0 +1,54 @@
+{
+  "source": {
+    "site": "decathlon_tr",
+    "category_url": "https://www.decathlon.com.tr/tum-sporlar/pilates/pilates-tisortleri",
+    "fetched_at_utc": "2026-04-08T19:43:22.606378+00:00",
+    "fetch_mode": "markdown_mirror",
+    "page_urls": [
+      "https://www.decathlon.com.tr/tum-sporlar/pilates/pilates-tisortleri"
+    ]
+  },
+  "category": {
+    "slug": "pilates-tisortleri",
+    "title": "Pilates Tişörtü Modelleri ve Fiyatları",
+    "controller": "category",
+    "product_count": 1,
+    "reported_product_count": null
+  },
+  "products": [
+    {
+      "model_code": "8913110",
+      "super_model_id": "338740",
+      "article_code": null,
+      "product_id": 338740,
+      "product_attribute_id": null,
+      "sku": null,
+      "sku_group_id": "8913110",
+      "name": "Pamuklu Bisiklet Yaka Tişört - Mavi",
+      "brand": "Domyos",
+      "category": null,
+      "price": 295.0,
+      "regular_price": 395.0,
+      "currency": "TRY",
+      "currency_sign": "₺",
+      "percent_off": 25,
+      "rating_average": null,
+      "rating_count": 4531,
+      "available": true,
+      "stock": null,
+      "country_available": true,
+      "zone_available": null,
+      "fulfillment_types": null,
+      "color": "MAVİ",
+      "size": null,
+      "url": "https://www.decathlon.com.tr/p/kadin-pamuklu-tisort-karamel-beji/_/R-p-338740?mc=8913110&c=MAV%C4%B0",
+      "base_product_url": "https://www.decathlon.com.tr/p/kadin-pamuklu-tisort-karamel-beji/_/R-p-338740",
+      "image_url": null,
+      "thumb_url": null,
+      "last_updated_on": null,
+      "lowest_price_in_30_days": null,
+      "discount_period": "13.03.2026 - 21.06.2026 arası",
+      "raw_title": "Pamuklu Bisiklet Yaka Tişört - Mavi"
+    }
+  ]
+}

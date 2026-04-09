@@ -1,0 +1,54 @@
+{
+  "source": {
+    "site": "decathlon_tr",
+    "category_url": "https://www.decathlon.com.tr/tum-sporlar/paten-buz-pateni/freeride-paten-tekerlekleri",
+    "fetched_at_utc": "2026-04-08T18:59:29.597695+00:00",
+    "fetch_mode": "markdown_mirror",
+    "page_urls": [
+      "https://www.decathlon.com.tr/tum-sporlar/paten-buz-pateni/freeride-paten-tekerlekleri"
+    ]
+  },
+  "category": {
+    "slug": "freeride-paten-tekerlekleri",
+    "title": "Freeride / Freestyle Paten Tekerlekleri ve Fiyatları",
+    "controller": "category",
+    "product_count": 1,
+    "reported_product_count": 1
+  },
+  "products": [
+    {
+      "model_code": "8583580",
+      "super_model_id": "309583",
+      "article_code": null,
+      "product_id": 309583,
+      "product_attribute_id": null,
+      "sku": null,
+      "sku_group_id": "8583580",
+      "name": "Paten Tekerleği - 4 Adet - 76 mm / 86A - Beyaz - MF",
+      "brand": "Oxelo",
+      "category": null,
+      "price": 895.0,
+      "regular_price": 895.0,
+      "currency": "TRY",
+      "currency_sign": "₺",
+      "percent_off": 0,
+      "rating_average": null,
+      "rating_count": 20,
+      "available": true,
+      "stock": null,
+      "country_available": true,
+      "zone_available": null,
+      "fulfillment_types": null,
+      "color": "BEYAZ",
+      "size": null,
+      "url": "https://www.decathlon.com.tr/p/paten-tekerlegi-4-adet-76-mm-86a-beyaz-mf/_/R-p-309583?mc=8583580&c=BEYAZ",
+      "base_product_url": "https://www.decathlon.com.tr/p/paten-tekerlegi-4-adet-76-mm-86a-beyaz-mf/_/R-p-309583",
+      "image_url": "https://contents.mediadecathlon.com/p1816586/k$a850c9b151d867357638d180719a177e/sq/paten-tekerlegi-4-adet-76-mm-86a-beyaz-mf.jpg?format=auto&f=800x0",
+      "thumb_url": null,
+      "last_updated_on": null,
+      "lowest_price_in_30_days": null,
+      "discount_period": null,
+      "raw_title": "Paten Tekerleği - 4 Adet - 76 mm / 86A - Beyaz - MF"
+    }
+  ]
+}

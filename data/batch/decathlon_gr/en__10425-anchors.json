@@ -1,0 +1,88 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/10425-anchors",
+    "fetched_at_utc": "2026-04-08T19:16:16.667013+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "10425-anchors",
+    "query": "",
+    "controller": "category",
+    "product_count": 2
+  },
+  "products": [
+    {
+      "model_code": "8362641",
+      "super_model_id": "X8362641",
+      "article_code": "2066496",
+      "product_id": 998362641,
+      "product_attribute_id": 61407,
+      "sku": "5b290655-b521-42bb-8c52-371ee6410cd3",
+      "sku_group_id": "8362641",
+      "name": "Grapnel Anchor for Small Boats and Kayaks 2.3 kg",
+      "brand": "PLASTIMO",
+      "category": "anchor",
+      "price": 24.99,
+      "regular_price": 24.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.63,
+      "rating_count": 16,
+      "available": false,
+      "stock": {
+        "1519": 0,
+        "global": 1,
+        "2255": 1,
+        "2341": 0
+      },
+      "country_available": false,
+      "zone_available": false,
+      "fulfillment_types": [],
+      "color": null,
+      "size": "",
+      "url": "https://www.decathlon.com.gr/en/p/998362641-61407-grapnel-anchor-for-small-boats-and-kayaks-23-kg.html",
+      "image_url": "https://contents.mediadecathlon.com/p210564/k$4eb1fe4dd435432e7923fb8f122ab45a/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p210564/k$4eb1fe4dd435432e7923fb8f122ab45a/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:22:22+03:00",
+      "lowest_price_in_30_days": 21
+    },
+    {
+      "model_code": "8362533",
+      "super_model_id": "X8362533",
+      "article_code": "2066249",
+      "product_id": 998362533,
+      "product_attribute_id": 61406,
+      "sku": "3062e66a-c9bb-4cf4-9abd-2d8fe42c77c9",
+      "sku_group_id": "8362533",
+      "name": "Grapnel Anchor for Small Boats and Kayaks 1.4 kg",
+      "brand": "PLASTIMO",
+      "category": "anchor",
+      "price": 14.99,
+      "regular_price": 14.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.5,
+      "rating_count": 52,
+      "available": false,
+      "stock": {
+        "1519": 1,
+        "global": 1,
+        "2255": 0,
+        "2341": 0
+      },
+      "country_available": false,
+      "zone_available": false,
+      "fulfillment_types": [],
+      "color": null,
+      "size": "......",
+      "url": "https://www.decathlon.com.gr/en/p/998362533-61406-grapnel-anchor-for-small-boats-and-kayaks-14-kg.html",
+      "image_url": "https://contents.mediadecathlon.com/p210559/k$5ebb92ffaa9fbc461c59e6d27ca01b26/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p210559/k$5ebb92ffaa9fbc461c59e6d27ca01b26/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:22:22+03:00",
+      "lowest_price_in_30_days": 14
+    }
+  ]
+}

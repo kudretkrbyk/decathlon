@@ -1,0 +1,126 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/12847-bicycle-reflectors",
+    "fetched_at_utc": "2026-04-08T19:24:08.304537+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "12847-bicycle-reflectors",
+    "query": "",
+    "controller": "category",
+    "product_count": 3
+  },
+  "products": [
+    {
+      "model_code": "8551546",
+      "super_model_id": "309388",
+      "article_code": "2780422",
+      "product_id": 309388,
+      "product_attribute_id": 156477,
+      "sku": "713f9a1e-e538-489e-98e8-dbf9880675eb",
+      "sku_group_id": "8551546",
+      "name": "Waterproof Day/Night Visibility Bag Cover - Neon Yellow",
+      "brand": "BTWIN",
+      "category": "protection case and Cover",
+      "price": 9.99,
+      "regular_price": 9.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.62,
+      "rating_count": 583,
+      "available": true,
+      "stock": {
+        "1519": 1,
+        "global": 8,
+        "2255": 1,
+        "2341": 6
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "STORE_DELIVERY",
+        "USER_DELIVERY",
+        "EXTERNAL_PICKUP"
+      ],
+      "color": "#FFE637",
+      "size": "UNIQUE",
+      "url": "https://www.decathlon.com.gr/en/p/309388-156477-waterproof-day-night-visibility-bag-cover-neon-yellow.html",
+      "image_url": "https://contents.mediadecathlon.com/p2074857/k$3e3bd9e87434ae6535835691e36ef77c/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2074857/k$3e3bd9e87434ae6535835691e36ef77c/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:23:07+03:00",
+      "lowest_price_in_30_days": 11
+    },
+    {
+      "model_code": "5634421",
+      "super_model_id": "520",
+      "article_code": "572311",
+      "product_id": 520,
+      "product_attribute_id": 17141,
+      "sku": "a08e9c45-714c-4656-8c8f-cdf6dbaa7436",
+      "sku_group_id": "5634421",
+      "name": "100 Bike Wheel Reflectors",
+      "brand": "BTWIN",
+      "category": "Reflective accessories",
+      "price": 3.99,
+      "regular_price": 3.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.61,
+      "rating_count": 618,
+      "available": true,
+      "stock": {
+        "2341": 6,
+        "global": 6
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "STORE_PICKUP"
+      ],
+      "color": null,
+      "size": "......",
+      "url": "https://www.decathlon.com.gr/en/p/520-17141-100-bike-wheel-reflectors.html",
+      "image_url": "https://contents.mediadecathlon.com/p116184/k$a24257b7c7edabe5e213b2a6643889f7/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p116184/k$a24257b7c7edabe5e213b2a6643889f7/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:21:23+03:00",
+      "lowest_price_in_30_days": 4
+    },
+    {
+      "model_code": "8580654",
+      "super_model_id": "312077",
+      "article_code": "4004321",
+      "product_id": 312077,
+      "product_attribute_id": 96485,
+      "sku": "7f5bdcef-cf1c-4661-80e5-460cb19583d4",
+      "sku_group_id": "8580654",
+      "name": "Bike Reflector Set - Germany",
+      "brand": "ELOPS",
+      "category": "Reflective accessories",
+      "price": 5,
+      "regular_price": 5,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.41,
+      "rating_count": 34,
+      "available": true,
+      "stock": {
+        "1519": 0,
+        "global": 0
+      },
+      "country_available": false,
+      "zone_available": false,
+      "fulfillment_types": [],
+      "color": null,
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/312077-96485-bike-reflector-set-germany.html",
+      "image_url": "https://contents.mediadecathlon.com/p1977524/k$5ec88a058ad04f2444370bda752ba77f/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p1977524/k$5ec88a058ad04f2444370bda752ba77f/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:22:44+03:00",
+      "lowest_price_in_30_days": 5
+    }
+  ]
+}

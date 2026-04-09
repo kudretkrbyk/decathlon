@@ -1,0 +1,54 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/11887-rugby-jerseys",
+    "fetched_at_utc": "2026-04-08T19:19:15.038942+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "11887-rugby-jerseys",
+    "query": "",
+    "controller": "category",
+    "product_count": 1
+  },
+  "products": [
+    {
+      "model_code": "8586743",
+      "super_model_id": "325382",
+      "article_code": "4026810",
+      "product_id": 325382,
+      "product_attribute_id": 141866,
+      "sku": "c1eebefb-29fc-4302-93e6-b53fa4606a2c",
+      "sku_group_id": "8586743",
+      "name": "Men's Short-Sleeved Rugby Shirt R100 - Black/Grey",
+      "brand": "KIPSTA",
+      "category": "t-shirt",
+      "price": 12,
+      "regular_price": 12,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.82,
+      "rating_count": 88,
+      "available": true,
+      "stock": {
+        "2341": 0,
+        "global": 0
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "STORE_DELIVERY",
+        "EXTERNAL_PICKUP",
+        "USER_DELIVERY"
+      ],
+      "color": "#9F9FA0",
+      "size": "XS",
+      "url": "https://www.decathlon.com.gr/en/p/325382-141860-men-s-short-sleeved-rugby-shirt-r100-black-grey.html",
+      "image_url": "https://contents.mediadecathlon.com/p2635406/k$1d5afcca6dbc59d8e6b3d5bb13c70f0f/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2635406/k$1d5afcca6dbc59d8e6b3d5bb13c70f0f/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:22:54+03:00",
+      "lowest_price_in_30_days": 12
+    }
+  ]
+}

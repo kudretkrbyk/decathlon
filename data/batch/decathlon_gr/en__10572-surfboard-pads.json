@@ -1,0 +1,86 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/10572-surfboard-pads",
+    "fetched_at_utc": "2026-04-08T19:17:25.587833+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "10572-surfboard-pads",
+    "query": "",
+    "controller": "category",
+    "product_count": 2
+  },
+  "products": [
+    {
+      "model_code": "8927288",
+      "super_model_id": "359697",
+      "article_code": "5425216",
+      "product_id": 359697,
+      "product_attribute_id": 402146,
+      "sku": "e54578c3-5b66-461b-bead-cf6385c576e2",
+      "sku_group_id": "8927288",
+      "name": "Surfboard pad 900 3 PIECES Pro Model Maxime Huscenot - Black",
+      "brand": "DECATHLON",
+      "category": null,
+      "price": 29.99,
+      "regular_price": 29.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 3.45,
+      "rating_count": 11,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "EXTERNAL_PICKUP",
+        "STORE_DELIVERY",
+        "USER_DELIVERY"
+      ],
+      "color": "#000000",
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/359697-402146-surfboard-pad-900-3-pieces-pro-model-maxime-huscenot-black.html",
+      "image_url": "https://contents.mediadecathlon.com/p2793450/k$4bc95a10e6ee204293f0cac3214030c0/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2793450/k$4bc95a10e6ee204293f0cac3214030c0/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:31:02+03:00",
+      "lowest_price_in_30_days": null
+    },
+    {
+      "model_code": "8927287",
+      "super_model_id": "359697",
+      "article_code": "5425215",
+      "product_id": 359697,
+      "product_attribute_id": 402145,
+      "sku": "903019b6-c424-435f-82ba-8e5f71a449c1",
+      "sku_group_id": "8927287",
+      "name": "Surfboard pad 900 3 PIECES Pro Model Maxime Huscenot - White",
+      "brand": "DECATHLON",
+      "category": null,
+      "price": 29.99,
+      "regular_price": 29.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 3.45,
+      "rating_count": 11,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "EXTERNAL_PICKUP",
+        "STORE_DELIVERY",
+        "USER_DELIVERY"
+      ],
+      "color": "#FFFFFF",
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/359697-402145-surfboard-pad-900-3-pieces-pro-model-maxime-huscenot-white.html",
+      "image_url": "https://contents.mediadecathlon.com/p2793439/k$3d9b39b1601b1f1e7a0c06140ccad3ac/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2793439/k$3d9b39b1601b1f1e7a0c06140ccad3ac/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:31:02+03:00",
+      "lowest_price_in_30_days": null
+    }
+  ]
+}

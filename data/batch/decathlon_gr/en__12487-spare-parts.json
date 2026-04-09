@@ -1,0 +1,86 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/12487-spare-parts",
+    "fetched_at_utc": "2026-04-08T19:22:54.196069+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "12487-spare-parts",
+    "query": "",
+    "controller": "category",
+    "product_count": 2
+  },
+  "products": [
+    {
+      "model_code": "8758867",
+      "super_model_id": "341490",
+      "article_code": "4573924",
+      "product_id": 341490,
+      "product_attribute_id": 396091,
+      "sku": "1cb2e63a-62c4-40ef-91bb-1e6e3f279d68",
+      "sku_group_id": "8758867",
+      "name": "LEFT-HANDED GRIP ADAPTER FOR SPEARGUN SPF 900",
+      "brand": "DECATHLON",
+      "category": null,
+      "price": 17.99,
+      "regular_price": 17.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": null,
+      "rating_count": null,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "EXTERNAL_PICKUP",
+        "STORE_DELIVERY",
+        "USER_DELIVERY"
+      ],
+      "color": null,
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/341490-396091-left-handed-grip-adapter-for-speargun-spf-900.html",
+      "image_url": "https://contents.mediadecathlon.com/p2521691/k$4d19e8627a1cc4cabe445f9c7eaf1c32/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2521691/k$4d19e8627a1cc4cabe445f9c7eaf1c32/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:30:23+03:00",
+      "lowest_price_in_30_days": null
+    },
+    {
+      "model_code": "8758865",
+      "super_model_id": "341396",
+      "article_code": "4573879",
+      "product_id": 341396,
+      "product_attribute_id": 396183,
+      "sku": "b528ad23-c0df-4f8b-8d36-4ecc531f4d84",
+      "sku_group_id": "8758865",
+      "name": "RIGHT-HANDED GRIP ADAPTER FOR SPEARGUN SPF 900",
+      "brand": "DECATHLON",
+      "category": null,
+      "price": 17.99,
+      "regular_price": 17.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": null,
+      "rating_count": null,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "EXTERNAL_PICKUP",
+        "STORE_DELIVERY",
+        "USER_DELIVERY"
+      ],
+      "color": null,
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/341396-396183-right-handed-grip-adapter-for-speargun-spf-900.html",
+      "image_url": "https://contents.mediadecathlon.com/p2521689/k$e3720e602ca090b99bfec0983f105499/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2521689/k$e3720e602ca090b99bfec0983f105499/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:30:24+03:00",
+      "lowest_price_in_30_days": null
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "source": {
+    "site": "decathlon_tr",
+    "category_url": "https://www.decathlon.com.tr/tum-sporlar/bisiklet/alyan-setleri",
+    "fetched_at_utc": "2026-04-08T18:58:34.594446+00:00",
+    "fetch_mode": "markdown_mirror",
+    "page_urls": [
+      "https://www.decathlon.com.tr/tum-sporlar/bisiklet/alyan-setleri"
+    ]
+  },
+  "category": {
+    "slug": "alyan-setleri",
+    "title": "Bisiklet Alyan Setleri & Anahtar Takımları",
+    "controller": "category",
+    "product_count": 1,
+    "reported_product_count": 1
+  },
+  "products": [
+    {
+      "model_code": "8902292",
+      "super_model_id": "100523",
+      "article_code": null,
+      "product_id": 100523,
+      "product_attribute_id": null,
+      "sku": null,
+      "sku_group_id": "8902292",
+      "name": "Jant Teli Anahtarı",
+      "brand": "Decathlon",
+      "category": null,
+      "price": 380.0,
+      "regular_price": 380.0,
+      "currency": "TRY",
+      "currency_sign": "₺",
+      "percent_off": 0,
+      "rating_average": null,
+      "rating_count": 275,
+      "available": true,
+      "stock": null,
+      "country_available": true,
+      "zone_available": null,
+      "fulfillment_types": null,
+      "color": "GRİ",
+      "size": null,
+      "url": "https://www.decathlon.com.tr/p/akort-anahtari/_/R-p-100523?mc=8902292&c=GR%C4%B0",
+      "base_product_url": "https://www.decathlon.com.tr/p/akort-anahtari/_/R-p-100523",
+      "image_url": "https://contents.mediadecathlon.com/p2622832/k$0f4a80f45560a25b4750332d3312e1ad/sq/akort-anahtari.jpg?format=auto&f=800x0",
+      "thumb_url": null,
+      "last_updated_on": null,
+      "lowest_price_in_30_days": null,
+      "discount_period": null,
+      "raw_title": "Jant Teli Anahtarı"
+    }
+  ]
+}

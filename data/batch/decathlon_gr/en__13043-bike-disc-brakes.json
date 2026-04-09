@@ -1,0 +1,90 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/13043-bike-disc-brakes",
+    "fetched_at_utc": "2026-04-08T19:24:45.701831+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "13043-bike-disc-brakes",
+    "query": "",
+    "controller": "category",
+    "product_count": 2
+  },
+  "products": [
+    {
+      "model_code": "8752420",
+      "super_model_id": "X8752420",
+      "article_code": "4642324",
+      "product_id": 998752420,
+      "product_attribute_id": 220505,
+      "sku": "711f1861-cb1c-4e89-a571-b2cd93db0f90",
+      "sku_group_id": "8752420",
+      "name": "180 mm Resin Brake Disc Rotor Centerlock SM-RT10",
+      "brand": "SHIMANO",
+      "category": "brakes spare parts",
+      "price": 16,
+      "regular_price": 16,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.6,
+      "rating_count": 5,
+      "available": false,
+      "stock": {
+        "": 0,
+        "global": 0
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "STORE_DELIVERY",
+        "USER_DELIVERY",
+        "EXTERNAL_PICKUP"
+      ],
+      "color": "#9F9FA0",
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/998752420-220505-180-mm-resin-brake-disc-rotor-centerlock-sm-rt10.html",
+      "image_url": "https://contents.mediadecathlon.com/p2479471/k$d3c76ed0cf57694185dafcc965ee688b/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2479471/k$d3c76ed0cf57694185dafcc965ee688b/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:24:18+03:00",
+      "lowest_price_in_30_days": 16
+    },
+    {
+      "model_code": "8955575",
+      "super_model_id": "370273",
+      "article_code": "5593567",
+      "product_id": 370273,
+      "product_attribute_id": 418404,
+      "sku": "da153f76-86e0-4bad-a0c9-90533bdd4aa2",
+      "sku_group_id": "8955575",
+      "name": "TR-52 160 mm 6-bolt disc brake",
+      "brand": "DECATHLON",
+      "category": "brakes spare parts",
+      "price": 10.99,
+      "regular_price": 10.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.73,
+      "rating_count": 15,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": {
+        "0": "STORE_PICKUP",
+        "1": "USER_DELIVERY",
+        "2": "EXTERNAL_PICKUP",
+        "4": "STORE_DELIVERY"
+      },
+      "color": null,
+      "size": "160 mm",
+      "url": "https://www.decathlon.com.gr/en/p/370273-418404-tr-52-160-mm-6-bolt-disc-brake.html",
+      "image_url": "https://contents.mediadecathlon.com/p3045029/k$8c59f2fbea67c1d3e0766ffc570ee485/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p3045029/k$8c59f2fbea67c1d3e0766ffc570ee485/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:32:40+03:00",
+      "lowest_price_in_30_days": null
+    }
+  ]
+}

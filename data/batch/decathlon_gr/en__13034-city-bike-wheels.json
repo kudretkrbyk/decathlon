@@ -1,0 +1,86 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/13034-city-bike-wheels",
+    "fetched_at_utc": "2026-04-08T19:24:43.762264+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "13034-city-bike-wheels",
+    "query": "",
+    "controller": "category",
+    "product_count": 2
+  },
+  "products": [
+    {
+      "model_code": "8519999",
+      "super_model_id": "199812",
+      "article_code": "2622740",
+      "product_id": 199812,
+      "product_attribute_id": 418047,
+      "sku": "50f8875a-e225-4403-bccd-8ac8f006bcf7",
+      "sku_group_id": "8519999",
+      "name": "Double-Walled 24V Rear Motor Wheel for the Tilt 500E Folding Bike - Black",
+      "brand": "OXYLANE",
+      "category": null,
+      "price": 275,
+      "regular_price": 275,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": null,
+      "rating_count": null,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "STORE_DELIVERY",
+        "USER_DELIVERY",
+        "EXTERNAL_PICKUP"
+      ],
+      "color": "#000000",
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/199812-418047-double-walled-24v-rear-motor-wheel-for-the-tilt-500e-folding-bike-black.html",
+      "image_url": "https://contents.mediadecathlon.com/p1635296/k$07f3e17f241899a6be7781ee7c3857c2/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p1635296/k$07f3e17f241899a6be7781ee7c3857c2/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:32:37+03:00",
+      "lowest_price_in_30_days": null
+    },
+    {
+      "model_code": "8331665",
+      "super_model_id": "314964",
+      "article_code": "655446",
+      "product_id": 314964,
+      "product_attribute_id": 417811,
+      "sku": "09dbbfc2-8dc9-4415-a61f-76f4285e8305",
+      "sku_group_id": "8331665",
+      "name": "Wheel 28\" Rear Double Wall Rim Freewheel V-Brake Hybrid Bike - Black",
+      "brand": "RIVERSIDE",
+      "category": null,
+      "price": 59,
+      "regular_price": 59,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.4,
+      "rating_count": 86,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "EXTERNAL_PICKUP",
+        "STORE_DELIVERY",
+        "USER_DELIVERY"
+      ],
+      "color": null,
+      "size": "......",
+      "url": "https://www.decathlon.com.gr/en/p/314964-417811-wheel-28-rear-double-wall-rim-freewheel-v-brake-hybrid-bike-black.html",
+      "image_url": "https://contents.mediadecathlon.com/p2106898/k$fc3ff38cc196dcb7830da93a2032c85d/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2106898/k$fc3ff38cc196dcb7830da93a2032c85d/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:32:34+03:00",
+      "lowest_price_in_30_days": null
+    }
+  ]
+}

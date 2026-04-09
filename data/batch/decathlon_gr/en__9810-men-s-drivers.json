@@ -1,0 +1,87 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/9810-men-s-drivers",
+    "fetched_at_utc": "2026-04-08T19:12:48.065975+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "9810-men-s-drivers",
+    "query": "",
+    "controller": "category",
+    "product_count": 2
+  },
+  "products": [
+    {
+      "model_code": "8554718",
+      "super_model_id": "308528",
+      "article_code": "2762184",
+      "product_id": 308528,
+      "product_attribute_id": 29955,
+      "sku": "fc03fc69-bdd1-42db-bc9c-809a736c9395",
+      "sku_group_id": "8554718",
+      "name": "Golf driver right-handed size 2 medium speed - INESIS 500",
+      "brand": "INESIS",
+      "category": "golf driver",
+      "price": 199.99,
+      "regular_price": 199.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.48,
+      "rating_count": 27,
+      "available": true,
+      "stock": {
+        "": 0,
+        "global": 0
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "USER_DELIVERY",
+        "STORE_DELIVERY"
+      ],
+      "color": null,
+      "size": "12°",
+      "url": "https://www.decathlon.com.gr/en/p/308528-29955-golf-driver-right-handed-size-2-medium-speed-inesis-500.html",
+      "image_url": "https://contents.mediadecathlon.com/p1731054/k$ed4900f5e9e669dcdb74846a32d22c8e/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p1731054/k$ed4900f5e9e669dcdb74846a32d22c8e/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:21:45+03:00",
+      "lowest_price_in_30_days": 200
+    },
+    {
+      "model_code": "8554714",
+      "super_model_id": "308060",
+      "article_code": "2762180",
+      "product_id": 308060,
+      "product_attribute_id": 29958,
+      "sku": "ae75c790-6f84-433c-9d14-2ced9dbe159e",
+      "sku_group_id": "8554714",
+      "name": "GOLF DRIVER 500 RIGHT HANDED SIZE 1 & LOW SPEED",
+      "brand": "INESIS",
+      "category": "golf driver",
+      "price": 199.99,
+      "regular_price": 199.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 3.9,
+      "rating_count": 10,
+      "available": true,
+      "stock": {
+        "": 0,
+        "global": 0
+      },
+      "country_available": false,
+      "zone_available": false,
+      "fulfillment_types": [],
+      "color": null,
+      "size": "12°",
+      "url": "https://www.decathlon.com.gr/en/p/308060-29958-golf-driver-500-right-handed-size-1-low-speed.html",
+      "image_url": "https://contents.mediadecathlon.com/p1958805/k$8fc2be41b4f545bb84e40efa0b3cb715/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p1958805/k$8fc2be41b4f545bb84e40efa0b3cb715/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:21:45+03:00",
+      "lowest_price_in_30_days": 200
+    }
+  ]
+}

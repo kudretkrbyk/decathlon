@@ -1,0 +1,54 @@
+{
+  "source": {
+    "site": "decathlon_tr",
+    "category_url": "https://www.decathlon.com.tr/tum-sporlar/boks/mma-eldiveni",
+    "fetched_at_utc": "2026-04-08T19:39:21.954614+00:00",
+    "fetch_mode": "markdown_mirror",
+    "page_urls": [
+      "https://www.decathlon.com.tr/tum-sporlar/boks/mma-eldiveni"
+    ]
+  },
+  "category": {
+    "slug": "mma-eldiveni",
+    "title": "MMA Eldiveni Fiyatları & Modelleri | Decathlon",
+    "controller": "category",
+    "product_count": 1,
+    "reported_product_count": 1
+  },
+  "products": [
+    {
+      "model_code": "8942333",
+      "super_model_id": "353554",
+      "article_code": null,
+      "product_id": 353554,
+      "product_attribute_id": null,
+      "sku": null,
+      "sku_group_id": "8942333",
+      "name": "Parmaksız Eldiven - Kahverengi",
+      "brand": "Domyos",
+      "category": null,
+      "price": 850.0,
+      "regular_price": 850.0,
+      "currency": "TRY",
+      "currency_sign": "₺",
+      "percent_off": 0,
+      "rating_average": null,
+      "rating_count": 99,
+      "available": true,
+      "stock": null,
+      "country_available": true,
+      "zone_available": null,
+      "fulfillment_types": null,
+      "color": "BEJ",
+      "size": null,
+      "url": "https://www.decathlon.com.tr/p/parmaksiz-eldiven-kahverengi/_/R-p-353554?mc=8942333&c=BEJ",
+      "base_product_url": "https://www.decathlon.com.tr/p/parmaksiz-eldiven-kahverengi/_/R-p-353554",
+      "image_url": "https://contents.mediadecathlon.com/p2190356/k$80566b24b753bde239f63873c912ee92/sq/bbda1eac-fd8a-4250-a2b2-495580861dc1.jpg?format=auto&f=800x0",
+      "thumb_url": null,
+      "last_updated_on": null,
+      "lowest_price_in_30_days": null,
+      "discount_period": null,
+      "raw_title": "Parmaksız Eldiven - Kahverengi"
+    }
+  ]
+}

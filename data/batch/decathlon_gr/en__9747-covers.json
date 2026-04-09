@@ -1,0 +1,91 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/9747-covers",
+    "fetched_at_utc": "2026-04-08T19:12:05.181812+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "9747-covers",
+    "query": "",
+    "controller": "category",
+    "product_count": 2
+  },
+  "products": [
+    {
+      "model_code": "8789061",
+      "super_model_id": "342392",
+      "article_code": "4797651",
+      "product_id": 342392,
+      "product_attribute_id": 210718,
+      "sku": "86f75b0d-8326-4eaf-863c-ccd6ba5a9b58",
+      "sku_group_id": "8789061",
+      "name": "Padel Backpack 14 L PBP Open - Mottled Grey",
+      "brand": "KUIKMA",
+      "category": "protection case and Cover",
+      "price": 12.99,
+      "regular_price": 12.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.71,
+      "rating_count": 149,
+      "available": true,
+      "stock": {
+        "": 0,
+        "global": 0
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": {
+        "0": "USER_DELIVERY",
+        "1": "EXTERNAL_PICKUP",
+        "2": "STORE_PICKUP",
+        "5": "STORE_DELIVERY"
+      },
+      "color": "#9F9FA0",
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/342392-210718-padel-backpack-14-l-pbp-open-mottled-grey.html",
+      "image_url": "https://contents.mediadecathlon.com/p2448171/k$b1effb1e21d470ee44e038893c43a9c7/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2448171/k$b1effb1e21d470ee44e038893c43a9c7/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:24:04+03:00",
+      "lowest_price_in_30_days": 13
+    },
+    {
+      "model_code": "8852960",
+      "super_model_id": "327645",
+      "article_code": "5075552",
+      "product_id": 327645,
+      "product_attribute_id": 392533,
+      "sku": "76d9d2fb-4eef-4c39-922b-33dc318163ef",
+      "sku_group_id": "8852960",
+      "name": "Insulated Padel Cover PC Elite - Black",
+      "brand": "KUIKMA",
+      "category": "protection case and Cover",
+      "price": 12.99,
+      "regular_price": 12.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.74,
+      "rating_count": 172,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": {
+        "0": "STORE_PICKUP",
+        "1": "USER_DELIVERY",
+        "2": "EXTERNAL_PICKUP",
+        "4": "STORE_DELIVERY"
+      },
+      "color": "#9F9FA0",
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/327645-392533-insulated-padel-cover-pc-elite-black.html",
+      "image_url": "https://contents.mediadecathlon.com/p2637869/k$c7e27d0f118715988ac92d68dcf08dd5/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2637869/k$c7e27d0f118715988ac92d68dcf08dd5/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:29:55+03:00",
+      "lowest_price_in_30_days": null
+    }
+  ]
+}

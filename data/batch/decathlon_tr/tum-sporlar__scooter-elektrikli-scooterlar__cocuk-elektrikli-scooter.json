@@ -1,0 +1,54 @@
+{
+  "source": {
+    "site": "decathlon_tr",
+    "category_url": "https://www.decathlon.com.tr/tum-sporlar/scooter-elektrikli-scooterlar/cocuk-elektrikli-scooter",
+    "fetched_at_utc": "2026-04-08T19:26:49.701674+00:00",
+    "fetch_mode": "markdown_mirror",
+    "page_urls": [
+      "https://www.decathlon.com.tr/tum-sporlar/scooter-elektrikli-scooterlar/cocuk-elektrikli-scooter"
+    ]
+  },
+  "category": {
+    "slug": "cocuk-elektrikli-scooter",
+    "title": "Çocuk Elektrikli Scooter Fiyatları ve Modelleri",
+    "controller": "category",
+    "product_count": 1,
+    "reported_product_count": 1
+  },
+  "products": [
+    {
+      "model_code": "8862095",
+      "super_model_id": "352004",
+      "article_code": null,
+      "product_id": 352004,
+      "product_attribute_id": null,
+      "sku": null,
+      "sku_group_id": "8862095",
+      "name": "Çocuk Elektrikli Scooter - 6 Yaş Üzeri - XSD100E",
+      "brand": "Oxelo",
+      "category": null,
+      "price": 12990.0,
+      "regular_price": 12990.0,
+      "currency": "TRY",
+      "currency_sign": "₺",
+      "percent_off": 0,
+      "rating_average": null,
+      "rating_count": 78,
+      "available": true,
+      "stock": null,
+      "country_available": true,
+      "zone_available": null,
+      "fulfillment_types": null,
+      "color": "SİYAH_MAVİ",
+      "size": null,
+      "url": "https://www.decathlon.com.tr/p/cocuk-elektrikli-scooter-6-yas-uzeri-xsd100e/_/R-p-352004?mc=8862095&c=S%C4%B0YAH_MAV%C4%B0",
+      "base_product_url": "https://www.decathlon.com.tr/p/cocuk-elektrikli-scooter-6-yas-uzeri-xsd100e/_/R-p-352004",
+      "image_url": "https://contents.mediadecathlon.com/p2646315/k$65889eb8af9955fc00944c54dfadfe2e/sq/cocuk-elektrikli-scooter-6-yas-uzeri-xsd100e.jpg?format=auto&f=800x0",
+      "thumb_url": null,
+      "last_updated_on": null,
+      "lowest_price_in_30_days": null,
+      "discount_period": null,
+      "raw_title": "Çocuk Elektrikli Scooter - 6 Yaş Üzeri - XSD100E"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/10163-curry-comb",
+    "fetched_at_utc": "2026-04-08T19:14:40.372406+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "10163-curry-comb",
+    "query": "",
+    "controller": "category",
+    "product_count": 3
+  },
+  "products": [
+    {
+      "model_code": "8555936",
+      "super_model_id": "129785",
+      "article_code": "2941106",
+      "product_id": 129785,
+      "product_attribute_id": 80451,
+      "sku": "f78f7566-0123-4809-9edf-eed28da86ee3",
+      "sku_group_id": "8555936",
+      "name": "Adult Large Horse Riding Sarvis Curry Comb Schooling - Blue",
+      "brand": "FOUGANZA",
+      "category": "Grooming",
+      "price": 1.99,
+      "regular_price": 1.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.82,
+      "rating_count": 103,
+      "available": false,
+      "stock": {
+        "2255": 9,
+        "global": 18,
+        "2341": 9
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "STORE_PICKUP",
+        "USER_DELIVERY",
+        "EXTERNAL_PICKUP"
+      ],
+      "color": "#0070B1",
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/129785-80451-adult-large-horse-riding-sarvis-curry-comb-schooling-blue.html",
+      "image_url": "https://contents.mediadecathlon.com/p1707893/k$8ef3ae50f9b60534d0887435d36af703/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p1707893/k$8ef3ae50f9b60534d0887435d36af703/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:22:32+03:00",
+      "lowest_price_in_30_days": 3
+    },
+    {
+      "model_code": "8580466",
+      "super_model_id": "324157",
+      "article_code": "4003926",
+      "product_id": 324157,
+      "product_attribute_id": 164241,
+      "sku": "593b6e09-c850-4a27-86ae-c4f399cd39ba",
+      "sku_group_id": "8580466",
+      "name": "Horse Riding Flexible Curry Comb (Large) - Black",
+      "brand": "FOUGANZA",
+      "category": "Grooming",
+      "price": 2.99,
+      "regular_price": 2.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.82,
+      "rating_count": 165,
+      "available": true,
+      "stock": {
+        "2255": 0,
+        "global": 0,
+        "2341": 0
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "EXTERNAL_PICKUP",
+        "STORE_DELIVERY",
+        "USER_DELIVERY"
+      ],
+      "color": "#FFFFFD",
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/324157-164241-horse-riding-flexible-curry-comb-large-black.html",
+      "image_url": "https://contents.mediadecathlon.com/p2127943/k$3936d06f6ca0f25aa0dd1694e0a4a97d/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2127943/k$3936d06f6ca0f25aa0dd1694e0a4a97d/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:23:19+03:00",
+      "lowest_price_in_30_days": 3
+    },
+    {
+      "model_code": "863102",
+      "super_model_id": "X863102",
+      "article_code": "4071142",
+      "product_id": 99863102,
+      "product_attribute_id": 82882,
+      "sku": "57a89663-f418-48a6-9d33-60206f4e081e",
+      "sku_group_id": "863102",
+      "name": "Circular Curry Comb Kerbl - Red",
+      "brand": "KERBL",
+      "category": "Grooming",
+      "price": 4.99,
+      "regular_price": 4.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.85,
+      "rating_count": 285,
+      "available": true,
+      "stock": {
+        "2255": 5,
+        "global": 11,
+        "2341": 6
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": {
+        "0": "STORE_PICKUP",
+        "1": "USER_DELIVERY",
+        "2": "EXTERNAL_PICKUP",
+        "4": "STORE_DELIVERY"
+      },
+      "color": null,
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/99863102-82882-circular-curry-comb-kerbl-red.html",
+      "image_url": "https://contents.mediadecathlon.com/p1786671/k$340e3fea4e84fe1611f4e541d19d408e/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p1786671/k$340e3fea4e84fe1611f4e541d19d408e/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:22:34+03:00",
+      "lowest_price_in_30_days": 5
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/6845-safety-glass-ear-muffs",
+    "fetched_at_utc": "2026-04-08T19:02:40.022242+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "6845-safety-glass-ear-muffs",
+    "query": "",
+    "controller": "category",
+    "product_count": 3
+  },
+  "products": [
+    {
+      "model_code": "8558024",
+      "super_model_id": "X8558024",
+      "article_code": "2868822",
+      "product_id": 998558024,
+      "product_attribute_id": 77568,
+      "sku": "51d421f6-2a19-4d8f-aee1-ce482a21d9fa",
+      "sku_group_id": "8558024",
+      "name": "PELTOR BULL'S EYE 1 EAR DEFENDERS BLACK",
+      "brand": "PELTOR",
+      "category": "earmuff",
+      "price": 24.99,
+      "regular_price": 24.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.66,
+      "rating_count": 197,
+      "available": true,
+      "stock": {
+        "2255": 0,
+        "global": 0
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "STORE_PICKUP",
+        "STORE_DELIVERY",
+        "USER_DELIVERY",
+        "EXTERNAL_PICKUP"
+      ],
+      "color": null,
+      "size": "......",
+      "url": "https://www.decathlon.com.gr/en/p/998558024-77568-peltor-bull-s-eye-1-ear-defenders-black.html",
+      "image_url": "https://contents.mediadecathlon.com/p1657521/k$d638a5b517400813a0bf6e0e11021f16/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p1657521/k$d638a5b517400813a0bf6e0e11021f16/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:22:31+03:00",
+      "lowest_price_in_30_days": 25
+    },
+    {
+      "model_code": "8394473",
+      "super_model_id": "X8394473",
+      "article_code": "2340310",
+      "product_id": 998394473,
+      "product_attribute_id": 39767,
+      "sku": "da657561-ed25-4ebd-b0b0-eb53bad19d63",
+      "sku_group_id": "8394473",
+      "name": "Junior ear muffs Peltor green",
+      "brand": "PELTOR",
+      "category": "earmuff",
+      "price": 24.99,
+      "regular_price": 24.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.59,
+      "rating_count": 122,
+      "available": true,
+      "stock": {
+        "2255": 0,
+        "global": 0
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "STORE_DELIVERY",
+        "EXTERNAL_PICKUP",
+        "USER_DELIVERY"
+      ],
+      "color": null,
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/998394473-39767-junior-ear-muffs-peltor-green.html",
+      "image_url": "https://contents.mediadecathlon.com/p1731507/k$65469721fd0c3d28be22cddaa0712e8c/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p1731507/k$65469721fd0c3d28be22cddaa0712e8c/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:22:05+03:00",
+      "lowest_price_in_30_days": 25
+    },
+    {
+      "model_code": "8660557",
+      "super_model_id": "X8660557",
+      "article_code": "4398729",
+      "product_id": 998660557,
+      "product_attribute_id": 141508,
+      "sku": "89e9fb07-6935-46cd-8f13-17d3d608ac2f",
+      "sku_group_id": "8660557",
+      "name": "UNIVERSAL EARPLUGS ORANGE",
+      "brand": "ALVIS",
+      "category": "parapharmacy",
+      "price": 5.99,
+      "regular_price": 5.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.51,
+      "rating_count": 178,
+      "available": true,
+      "stock": {
+        "2255": 0,
+        "global": 0
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "STORE_PICKUP",
+        "EXTERNAL_PICKUP",
+        "STORE_DELIVERY",
+        "USER_DELIVERY"
+      ],
+      "color": null,
+      "size": "No size.",
+      "url": "https://www.decathlon.com.gr/en/p/998660557-141508-universal-earplugs-orange.html",
+      "image_url": "https://contents.mediadecathlon.com/p2084462/k$f57cde1dad82a56a7d4799a1eea22d36/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2084462/k$f57cde1dad82a56a7d4799a1eea22d36/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:22:54+03:00",
+      "lowest_price_in_30_days": 6
+    }
+  ]
+}

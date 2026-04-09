@@ -1,0 +1,127 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/10339-neopren-swimming-socks-gloves",
+    "fetched_at_utc": "2026-04-08T19:15:25.562818+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "10339-neopren-swimming-socks-gloves",
+    "query": "",
+    "controller": "category",
+    "product_count": 3
+  },
+  "products": [
+    {
+      "model_code": "8548273",
+      "super_model_id": "306177",
+      "article_code": "2693500",
+      "product_id": 306177,
+      "product_attribute_id": 104936,
+      "sku": "c82b7f77-c303-4af1-9e6e-d52c3c572b9f",
+      "sku_group_id": "8548273",
+      "name": "2 mm neoprene swimming gloves, black",
+      "brand": "DECATHLON",
+      "category": "neoprene textile",
+      "price": 28.99,
+      "regular_price": 28.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.24,
+      "rating_count": 34,
+      "available": false,
+      "stock": {
+        "": 0,
+        "global": 0
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "STORE_DELIVERY",
+        "EXTERNAL_PICKUP",
+        "USER_DELIVERY"
+      ],
+      "color": "#FFFFFF",
+      "size": "S",
+      "url": "https://www.decathlon.com.gr/en/p/306177-104934-2-mm-neoprene-swimming-gloves-black.html",
+      "image_url": "https://contents.mediadecathlon.com/p1926198/k$a7bd0c79f1fbedd9b31d811853228c8c/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p1926198/k$a7bd0c79f1fbedd9b31d811853228c8c/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:22:51+03:00",
+      "lowest_price_in_30_days": 29
+    },
+    {
+      "model_code": "8891882",
+      "super_model_id": "356049",
+      "article_code": "5264704",
+      "product_id": 356049,
+      "product_attribute_id": 413845,
+      "sku": "009de231-9224-4f7f-b140-dd78751f9164",
+      "sku_group_id": "8891882",
+      "name": "Diving gloves 2 mm neoprene, Essentiel black",
+      "brand": "DECATHLON",
+      "category": "gloves",
+      "price": 14.99,
+      "regular_price": 14.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 5,
+      "rating_count": 1,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "USER_DELIVERY",
+        "STORE_DELIVERY",
+        "EXTERNAL_PICKUP"
+      ],
+      "color": "#000000",
+      "size": "2XL",
+      "url": "https://www.decathlon.com.gr/en/p/356049-413840-diving-gloves-2-mm-neoprene-essentiel-black.html",
+      "image_url": "https://contents.mediadecathlon.com/p3017177/k$19a455e77f88b79494b8615782adca61/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p3017177/k$19a455e77f88b79494b8615782adca61/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:32:09+03:00",
+      "lowest_price_in_30_days": null
+    },
+    {
+      "model_code": "8615103",
+      "super_model_id": "306164",
+      "article_code": "4218689",
+      "product_id": 306164,
+      "product_attribute_id": 228927,
+      "sku": "9fbd1c05-02d7-4938-b8fc-36953caf0401",
+      "sku_group_id": "8615103",
+      "name": "Neoprene Swimming Socks",
+      "brand": "NABAIJI",
+      "category": "neoprene textile",
+      "price": 20,
+      "regular_price": 20,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.44,
+      "rating_count": 64,
+      "available": true,
+      "stock": {
+        "": 0,
+        "global": 0
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "EXTERNAL_PICKUP",
+        "STORE_DELIVERY",
+        "USER_DELIVERY"
+      ],
+      "color": "#FFFFFF",
+      "size": "2.5-3 - 35/36",
+      "url": "https://www.decathlon.com.gr/en/p/306164-228927-neoprene-swimming-socks.html",
+      "image_url": "https://contents.mediadecathlon.com/p1941522/k$60cf36c3630524635754fb34f449272e/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p1941522/k$60cf36c3630524635754fb34f449272e/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:24:25+03:00",
+      "lowest_price_in_30_days": 20
+    }
+  ]
+}

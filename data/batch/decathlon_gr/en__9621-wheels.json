@@ -1,0 +1,50 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/9621-wheels",
+    "fetched_at_utc": "2026-04-08T19:11:14.087855+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "9621-wheels",
+    "query": "",
+    "controller": "category",
+    "product_count": 1
+  },
+  "products": [
+    {
+      "model_code": "8510494",
+      "super_model_id": "302857",
+      "article_code": "2453051",
+      "product_id": 302857,
+      "product_attribute_id": 43890,
+      "sku": "05562677-30e9-4936-92fa-861a8e861376",
+      "sku_group_id": "8510494",
+      "name": "54 mm 85A Roller Skate Wheels 4-Pack - White",
+      "brand": "OXELO",
+      "category": "Wheel",
+      "price": 8,
+      "regular_price": 8,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.4,
+      "rating_count": 10,
+      "available": true,
+      "stock": {
+        "": 0,
+        "global": 0
+      },
+      "country_available": false,
+      "zone_available": false,
+      "fulfillment_types": [],
+      "color": "#FFFFFF",
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/302857-43890-54-mm-85a-roller-skate-wheels-4-pack-white.html",
+      "image_url": "https://contents.mediadecathlon.com/p1524391/k$852ab44faa21ee6ea3500e6659d7b1f3/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p1524391/k$852ab44faa21ee6ea3500e6659d7b1f3/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:22:09+03:00",
+      "lowest_price_in_30_days": 8
+    }
+  ]
+}

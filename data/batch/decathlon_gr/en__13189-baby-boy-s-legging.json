@@ -1,0 +1,51 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/13189-baby-boy-s-legging",
+    "fetched_at_utc": "2026-04-08T19:25:15.747899+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "13189-baby-boy-s-legging",
+    "query": "",
+    "controller": "category",
+    "product_count": 1
+  },
+  "products": [
+    {
+      "model_code": "8919770",
+      "super_model_id": "335260",
+      "article_code": "5414888",
+      "product_id": 335260,
+      "product_attribute_id": 374296,
+      "sku": "ae178904-7d14-4976-84d3-7f56d3441559",
+      "sku_group_id": "8919770",
+      "name": "Kids' Cotton Babygym Leggings - Black/White Print",
+      "brand": "DOMYOS",
+      "category": null,
+      "price": 7.99,
+      "regular_price": 7.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.67,
+      "rating_count": 21,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "USER_DELIVERY",
+        "EXTERNAL_PICKUP",
+        "STORE_DELIVERY"
+      ],
+      "color": "#000000",
+      "size": "4-5years/3'4\"-3'7\"",
+      "url": "https://www.decathlon.com.gr/en/p/335260-374295-kids-cotton-babygym-leggings-black-white-print.html",
+      "image_url": "https://contents.mediadecathlon.com/p2794693/k$8a9ea4ed38656a6f5989aab418bf3f42/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2794693/k$8a9ea4ed38656a6f5989aab418bf3f42/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T14:00:35+03:00",
+      "lowest_price_in_30_days": null
+    }
+  ]
+}

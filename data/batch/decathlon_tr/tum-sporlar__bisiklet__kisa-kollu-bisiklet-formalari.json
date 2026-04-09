@@ -1,0 +1,54 @@
+{
+  "source": {
+    "site": "decathlon_tr",
+    "category_url": "https://www.decathlon.com.tr/tum-sporlar/bisiklet/kisa-kollu-bisiklet-formalari",
+    "fetched_at_utc": "2026-04-08T19:38:07.437890+00:00",
+    "fetch_mode": "markdown_mirror",
+    "page_urls": [
+      "https://www.decathlon.com.tr/tum-sporlar/bisiklet/kisa-kollu-bisiklet-formalari"
+    ]
+  },
+  "category": {
+    "slug": "kisa-kollu-bisiklet-formalari",
+    "title": "Kısa Kollu Bisiklet Formaları ve Fiyatları",
+    "controller": "category",
+    "product_count": 1,
+    "reported_product_count": 22
+  },
+  "products": [
+    {
+      "model_code": "8774121",
+      "super_model_id": "337652",
+      "article_code": null,
+      "product_id": 337652,
+      "product_attribute_id": null,
+      "sku": null,
+      "sku_group_id": "8774121",
+      "name": "Racer 2 Unisex Kısa Kollu Yol Bisikleti Forması",
+      "brand": "Van rysel",
+      "category": null,
+      "price": 1450.0,
+      "regular_price": 1790.0,
+      "currency": "TRY",
+      "currency_sign": "₺",
+      "percent_off": 18,
+      "rating_average": null,
+      "rating_count": 1386,
+      "available": true,
+      "stock": null,
+      "country_available": true,
+      "zone_available": null,
+      "fulfillment_types": null,
+      "color": "BEYAZ",
+      "size": null,
+      "url": "https://www.decathlon.com.tr/p/racer-2-unisex-kisa-kollu-yol-bisikleti-formasi/_/R-p-337652?mc=8774121&c=BEYAZ",
+      "base_product_url": "https://www.decathlon.com.tr/p/racer-2-unisex-kisa-kollu-yol-bisikleti-formasi/_/R-p-337652",
+      "image_url": "https://contents.mediadecathlon.com/p3073147/k$2d7f60f1a58f7317cb00e8a684d2e467/sq/racer-2-unisex-kisa-kollu-yol-bisikleti-formasi.jpg?format=auto&f=800x0",
+      "thumb_url": null,
+      "last_updated_on": null,
+      "lowest_price_in_30_days": null,
+      "discount_period": "13.03.2026 - 21.06.2026 arası",
+      "raw_title": "Racer 2 Unisex Kısa Kollu Yol Bisikleti Forması"
+    }
+  ]
+}

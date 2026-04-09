@@ -1,0 +1,50 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/13070-roof-car-bike-rack",
+    "fetched_at_utc": "2026-04-08T19:24:50.412556+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "13070-roof-car-bike-rack",
+    "query": "",
+    "controller": "category",
+    "product_count": 1
+  },
+  "products": [
+    {
+      "model_code": "8676835",
+      "super_model_id": "X8676835",
+      "article_code": "4498689",
+      "product_id": 998676835,
+      "product_attribute_id": 359511,
+      "sku": "26fe6aae-060a-4f7f-b3da-81922fdabde4",
+      "sku_group_id": "8676835",
+      "name": "Roof Bike Carrier ProRide 598",
+      "brand": "THULE",
+      "category": "Bike transport",
+      "price": 170,
+      "regular_price": 170,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.75,
+      "rating_count": 44,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "USER_DELIVERY",
+        "STORE_DELIVERY"
+      ],
+      "color": null,
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/998676835-359511-roof-bike-carrier-proride-598.html",
+      "image_url": "https://contents.mediadecathlon.com/p2061331/k$f8dfd0f3dbceec7aedf1504d9a0b16e6/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2061331/k$f8dfd0f3dbceec7aedf1504d9a0b16e6/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:25:57+03:00",
+      "lowest_price_in_30_days": null
+    }
+  ]
+}

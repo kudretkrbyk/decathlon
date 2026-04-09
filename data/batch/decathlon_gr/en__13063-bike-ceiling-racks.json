@@ -1,0 +1,87 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/13063-bike-ceiling-racks",
+    "fetched_at_utc": "2026-04-08T19:24:49.126584+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "13063-bike-ceiling-racks",
+    "query": "",
+    "controller": "category",
+    "product_count": 2
+  },
+  "products": [
+    {
+      "model_code": "8765661",
+      "super_model_id": "X8765661",
+      "article_code": "4686907",
+      "product_id": 998765661,
+      "product_attribute_id": 392739,
+      "sku": "cc6ad494-f1c8-4e65-9e59-90f26cd4e4da",
+      "sku_group_id": "8765661",
+      "name": "Bike Lift Mottez",
+      "brand": "MOTTEZ",
+      "category": null,
+      "price": 20,
+      "regular_price": 20,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 3.87,
+      "rating_count": 30,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "USER_DELIVERY",
+        "EXTERNAL_PICKUP",
+        "STORE_DELIVERY"
+      ],
+      "color": null,
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/998765661-392739-bike-lift-mottez.html",
+      "image_url": "https://contents.mediadecathlon.com/p2177512/k$bfa31cf695dc45560d00322a1d318d26/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2177512/k$bfa31cf695dc45560d00322a1d318d26/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:29:58+03:00",
+      "lowest_price_in_30_days": null
+    },
+    {
+      "model_code": "8873853",
+      "super_model_id": "353865",
+      "article_code": "5178016",
+      "product_id": 353865,
+      "product_attribute_id": 392559,
+      "sku": "e6b87de0-248c-4b64-a39c-698b1d92f961",
+      "sku_group_id": "8873853",
+      "name": "Wall and ceiling bike rack - black",
+      "brand": "DECATHLON",
+      "category": null,
+      "price": 7,
+      "regular_price": 7,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.72,
+      "rating_count": 88,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": {
+        "0": "STORE_PICKUP",
+        "1": "EXTERNAL_PICKUP",
+        "2": "USER_DELIVERY",
+        "5": "STORE_DELIVERY"
+      },
+      "color": null,
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/353865-392559-wall-and-ceiling-bike-rack-black.html",
+      "image_url": "https://contents.mediadecathlon.com/p2863422/k$ad34ed0671f82beaabf17df6a93b0223/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2863422/k$ad34ed0671f82beaabf17df6a93b0223/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:29:56+03:00",
+      "lowest_price_in_30_days": null
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/12139-long-sleeved-t-shirts",
+    "fetched_at_utc": "2026-04-08T19:22:01.990780+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "12139-long-sleeved-t-shirts",
+    "query": "",
+    "controller": "category",
+    "product_count": 2
+  },
+  "products": [
+    {
+      "model_code": "8394789",
+      "super_model_id": "152557",
+      "article_code": "2342119",
+      "product_id": 152557,
+      "product_attribute_id": 34283,
+      "sku": "91d13f7c-a335-4b01-8d13-20fd034b73e6",
+      "sku_group_id": "8394789",
+      "name": "Women's Running T-Shirt Black With Long Sleeves",
+      "brand": "KIPRUN",
+      "category": "t-shirt",
+      "price": 14.99,
+      "regular_price": 14.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.84,
+      "rating_count": 6593,
+      "available": true,
+      "stock": {
+        "1519": 2,
+        "global": 13,
+        "2255": 3,
+        "2341": 8
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "USER_DELIVERY",
+        "STORE_DELIVERY",
+        "EXTERNAL_PICKUP"
+      ],
+      "color": "#000000",
+      "size": "UK 18 / FR 48",
+      "url": "https://www.decathlon.com.gr/en/p/152557-34277-women-s-running-t-shirt-black-with-long-sleeves.html",
+      "image_url": "https://contents.mediadecathlon.com/p2607279/k$74a19850531d0ec9f8f07de3eb1ac637/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2607279/k$74a19850531d0ec9f8f07de3eb1ac637/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:21:55+03:00",
+      "lowest_price_in_30_days": 15
+    },
+    {
+      "model_code": "8650499",
+      "super_model_id": "334259",
+      "article_code": "4340944",
+      "product_id": 334259,
+      "product_attribute_id": 277230,
+      "sku": "b1e30e1c-53a1-4957-9c9d-5dc73aad2afc",
+      "sku_group_id": "8650499",
+      "name": "Women's Running Breathable Jacket-KIPRUN Run 100 Dry-Black",
+      "brand": "KALENJI",
+      "category": "t-shirt",
+      "price": 20,
+      "regular_price": 20,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.71,
+      "rating_count": 931,
+      "available": false,
+      "stock": {
+        "1519": 1,
+        "global": 1,
+        "2255": 0,
+        "2341": 0
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "EXTERNAL_PICKUP",
+        "STORE_DELIVERY",
+        "USER_DELIVERY"
+      ],
+      "color": "#000000",
+      "size": "UK 18 / FR 48",
+      "url": "https://www.decathlon.com.gr/en/p/334259-277224-women-s-running-breathable-jacket-kiprun-run-100-dry-black.html",
+      "image_url": "https://contents.mediadecathlon.com/p2156256/k$d7146f007b131f630323a49a099b92b0/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2156256/k$d7146f007b131f630323a49a099b92b0/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:24:48+03:00",
+      "lowest_price_in_30_days": 20
+    }
+  ]
+}

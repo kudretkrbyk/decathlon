@@ -1,0 +1,51 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/13313-kids-swim-rings",
+    "fetched_at_utc": "2026-04-08T19:25:45.476308+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "13313-kids-swim-rings",
+    "query": "",
+    "controller": "category",
+    "product_count": 1
+  },
+  "products": [
+    {
+      "model_code": "8933276",
+      "super_model_id": "184074",
+      "article_code": "5487791",
+      "product_id": 184074,
+      "product_attribute_id": 377750,
+      "sku": "a0920607-6c12-4e17-a8ef-cf492018eb74",
+      "sku_group_id": "8933276",
+      "name": "Baby seat swim ring with handles 7-11 kg - yellow",
+      "brand": "DECATHLON",
+      "category": "buoy",
+      "price": 11.99,
+      "regular_price": 11.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.68,
+      "rating_count": 435,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "EXTERNAL_PICKUP",
+        "STORE_DELIVERY",
+        "USER_DELIVERY"
+      ],
+      "color": "#FFE637",
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/184074-377750-baby-seat-swim-ring-with-handles-7-11-kg-yellow.html",
+      "image_url": "https://contents.mediadecathlon.com/p2515842/k$ea88f35d3e90b6f9a370aa8df170201a/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2515842/k$ea88f35d3e90b6f9a370aa8df170201a/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:27:31+03:00",
+      "lowest_price_in_30_days": null
+    }
+  ]
+}

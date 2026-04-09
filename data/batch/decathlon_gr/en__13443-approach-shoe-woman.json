@@ -1,0 +1,51 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/13443-approach-shoe-woman",
+    "fetched_at_utc": "2026-04-08T19:26:15.728375+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "13443-approach-shoe-woman",
+    "query": "",
+    "controller": "category",
+    "product_count": 1
+  },
+  "products": [
+    {
+      "model_code": "8916805",
+      "super_model_id": "359226",
+      "article_code": "5406431",
+      "product_id": 359226,
+      "product_attribute_id": 363603,
+      "sku": "c8206966-d631-4b0f-ac96-f20fb11763ea",
+      "sku_group_id": "8916805",
+      "name": "Women's Waterproof Approach Shoes Rock - Grey",
+      "brand": "SIMOND",
+      "category": "shoes",
+      "price": 119.99,
+      "regular_price": 119.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.33,
+      "rating_count": 3,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "STORE_DELIVERY",
+        "EXTERNAL_PICKUP",
+        "USER_DELIVERY"
+      ],
+      "color": "#0070B1",
+      "size": "UK 7  EU41",
+      "url": "https://www.decathlon.com.gr/en/p/359226-363598-women-s-waterproof-approach-shoes-rock-grey.html",
+      "image_url": "https://contents.mediadecathlon.com/p2793189/k$1aea09f889314a642c37926de2893a7e/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2793189/k$1aea09f889314a642c37926de2893a7e/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:26:15+03:00",
+      "lowest_price_in_30_days": null
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/9815-golf-putters",
+    "fetched_at_utc": "2026-04-08T19:12:50.336525+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "9815-golf-putters",
+    "query": "",
+    "controller": "category",
+    "product_count": 1
+  },
+  "products": [
+    {
+      "model_code": "8626258",
+      "super_model_id": "324295",
+      "article_code": "4247064",
+      "product_id": 324295,
+      "product_attribute_id": 145114,
+      "sku": "41e2389d-4cb6-4f2d-ab38-036d55e7d567",
+      "sku_group_id": "8626258",
+      "name": "Toe hang golf putter right handed - INESIS blade",
+      "brand": "INESIS",
+      "category": "Golf putter and chipper",
+      "price": 99.99,
+      "regular_price": 99.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.67,
+      "rating_count": 9,
+      "available": true,
+      "stock": {
+        "": 0,
+        "global": 0
+      },
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "STORE_DELIVERY",
+        "USER_DELIVERY"
+      ],
+      "color": null,
+      "size": "34\"",
+      "url": "https://www.decathlon.com.gr/en/p/324295-145113-toe-hang-golf-putter-right-handed-inesis-blade.html",
+      "image_url": "https://contents.mediadecathlon.com/p2011441/k$91ac2e17fbb82846fcdd3fb2be4786bf/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2011441/k$91ac2e17fbb82846fcdd3fb2be4786bf/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:22:57+03:00",
+      "lowest_price_in_30_days": 100
+    }
+  ]
+}

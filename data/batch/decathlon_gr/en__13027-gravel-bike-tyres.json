@@ -1,0 +1,82 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/13027-gravel-bike-tyres",
+    "fetched_at_utc": "2026-04-08T19:24:42.895378+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "13027-gravel-bike-tyres",
+    "query": "",
+    "controller": "category",
+    "product_count": 2
+  },
+  "products": [
+    {
+      "model_code": "8896300",
+      "super_model_id": "X8896300",
+      "article_code": "5297033",
+      "product_id": 998896300,
+      "product_attribute_id": 388973,
+      "sku": "9e24f74e-aab0-47d8-89eb-7ba28a5206bc",
+      "sku_group_id": "8896300",
+      "name": "700x40 Hardskin Tubeless Ready Gravel Bike Tyre Touareg Tanwall - Bronze",
+      "brand": "HUTCHINSON",
+      "category": null,
+      "price": 40,
+      "regular_price": 40,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.56,
+      "rating_count": 41,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "EXTERNAL_PICKUP",
+        "STORE_DELIVERY",
+        "USER_DELIVERY"
+      ],
+      "color": "#000000",
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/998896300-388973-700x40-hardskin-tubeless-ready-gravel-bike-tyre-touareg-tanwall-bronze.html",
+      "image_url": "https://contents.mediadecathlon.com/p2474087/k$d54a88eea41217f755feed373e806a22/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2474087/k$d54a88eea41217f755feed373e806a22/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:29:11+03:00",
+      "lowest_price_in_30_days": null
+    },
+    {
+      "model_code": "8409298",
+      "super_model_id": "X8409298",
+      "article_code": "2427387",
+      "product_id": 998409298,
+      "product_attribute_id": 361831,
+      "sku": "8ae3d104-5290-4fcf-955b-c58b16cb85a2",
+      "sku_group_id": "8409298",
+      "name": "Lithion.2 Road Bike Tyre 700x25",
+      "brand": "MICHELIN",
+      "category": "tires",
+      "price": 17.99,
+      "regular_price": 17.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 4.42,
+      "rating_count": 271,
+      "available": false,
+      "stock": null,
+      "country_available": false,
+      "zone_available": false,
+      "fulfillment_types": [],
+      "color": null,
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/998409298-361831-lithion2-road-bike-tyre-700x25.html",
+      "image_url": "https://contents.mediadecathlon.com/p1414928/k$6a379bdb53c230abaf0bc62fc38e3b24/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p1414928/k$6a379bdb53c230abaf0bc62fc38e3b24/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:26:07+03:00",
+      "lowest_price_in_30_days": null
+    }
+  ]
+}

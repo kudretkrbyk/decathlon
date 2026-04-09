@@ -1,0 +1,82 @@
+{
+  "source": {
+    "site": "decathlon_gr",
+    "category_url": "https://www.decathlon.com.gr/en/10518-kites-bars",
+    "fetched_at_utc": "2026-04-08T19:16:47.212742+00:00",
+    "fetch_mode": "embedded_prestashop_json"
+  },
+  "category": {
+    "slug": "10518-kites-bars",
+    "query": "",
+    "controller": "category",
+    "product_count": 2
+  },
+  "products": [
+    {
+      "model_code": "8969458",
+      "super_model_id": "332053",
+      "article_code": "5677808",
+      "product_id": 332053,
+      "product_attribute_id": 410165,
+      "sku": "5e265a60-b129-4e28-95e8-c5435c43890b",
+      "sku_group_id": "8969458",
+      "name": "Traction wing 2.5m2 with bar, 100 red",
+      "brand": "DECATHLON",
+      "category": null,
+      "price": 99.99,
+      "regular_price": 99.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 3.58,
+      "rating_count": 12,
+      "available": false,
+      "stock": null,
+      "country_available": true,
+      "zone_available": true,
+      "fulfillment_types": [
+        "USER_DELIVERY",
+        "EXTERNAL_PICKUP",
+        "STORE_DELIVERY"
+      ],
+      "color": "#DB002C",
+      "size": "2.5 m²",
+      "url": "https://www.decathlon.com.gr/en/p/332053-410165-traction-wing-25m2-with-bar-100-red.html",
+      "image_url": "https://contents.mediadecathlon.com/p3120026/k$c310325aae604a3e0950df843b62eba9/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p3120026/k$c310325aae604a3e0950df843b62eba9/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:31:49+03:00",
+      "lowest_price_in_30_days": null
+    },
+    {
+      "model_code": "8620150",
+      "super_model_id": "X8620150",
+      "article_code": "4251720",
+      "product_id": 998620150,
+      "product_attribute_id": 335386,
+      "sku": "78a20787-c6eb-42a5-9e00-e9161b3f8f18",
+      "sku_group_id": "8620150",
+      "name": "Kitesurfing kite - W - PERFORMANCE WAVE - 7M2",
+      "brand": "ORAO",
+      "category": "kites",
+      "price": 489.99,
+      "regular_price": 489.99,
+      "currency": "EUR",
+      "currency_sign": "€",
+      "percent_off": 0,
+      "rating_average": 0,
+      "rating_count": 0,
+      "available": false,
+      "stock": null,
+      "country_available": false,
+      "zone_available": false,
+      "fulfillment_types": [],
+      "color": null,
+      "size": "No Size",
+      "url": "https://www.decathlon.com.gr/en/p/998620150-335386-kitesurfing-kite-w-performance-wave-7m2.html",
+      "image_url": "https://contents.mediadecathlon.com/p2028522/k$7694a911b938a1d745cd0d9dc7e85dea/prod.jpg?format=auto&quality=40&f=520x520",
+      "thumb_url": "https://contents.mediadecathlon.com/p2028522/k$7694a911b938a1d745cd0d9dc7e85dea/prod.jpg?format=auto&quality=40&f=40x40",
+      "last_updated_on": "2026-04-08T04:25:12+03:00",
+      "lowest_price_in_30_days": 690
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "source": {
+    "site": "decathlon_tr",
+    "category_url": "https://www.decathlon.com.tr/tum-sporlar/ruzgar-sporlari/windsurf",
+    "fetched_at_utc": "2026-04-08T18:59:56.768188+00:00",
+    "fetch_mode": "markdown_mirror",
+    "page_urls": [
+      "https://www.decathlon.com.tr/tum-sporlar/ruzgar-sporlari/windsurf"
+    ]
+  },
+  "category": {
+    "slug": "windsurf",
+    "title": "Windsurf Malzemeleri & Rüzgar Sörfü Ekipmanları | Decathlon",
+    "controller": "category",
+    "product_count": 1,
+    "reported_product_count": 1
+  },
+  "products": [
+    {
+      "model_code": "8589227",
+      "super_model_id": "326050",
+      "article_code": null,
+      "product_id": 326050,
+      "product_attribute_id": null,
+      "sku": null,
+      "sku_group_id": "8589227",
+      "name": "Rüzgar Sörfü Mat Kılıfı",
+      "brand": "Tamahoo",
+      "category": null,
+      "price": 990.0,
+      "regular_price": 990.0,
+      "currency": "TRY",
+      "currency_sign": "₺",
+      "percent_off": 0,
+      "rating_average": null,
+      "rating_count": 6,
+      "available": true,
+      "stock": null,
+      "country_available": true,
+      "zone_available": null,
+      "fulfillment_types": null,
+      "color": "PEMBE_GRİ",
+      "size": null,
+      "url": "https://www.decathlon.com.tr/p/ruzgar-sorfu-mat-kilifi/_/R-p-326050?mc=8589227&c=PEMBE_GR%C4%B0",
+      "base_product_url": "https://www.decathlon.com.tr/p/ruzgar-sorfu-mat-kilifi/_/R-p-326050",
+      "image_url": "https://contents.mediadecathlon.com/p2029859/k$352f6d4428d716de682b27b5a6e73f09/sq/2512720c-eeba-4003-b9ac-0362c52e3544.jpg?format=auto&f=800x0",
+      "thumb_url": null,
+      "last_updated_on": null,
+      "lowest_price_in_30_days": null,
+      "discount_period": null,
+      "raw_title": "Rüzgar Sörfü Mat Kılıfı"
+    }
+  ]
+}
